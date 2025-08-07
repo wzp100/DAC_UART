@@ -61,6 +61,10 @@ void Error_Handler(void);
 #define KEY0_GPIO_Port GPIOA
 #define KEY1_Pin GPIO_PIN_2
 #define KEY1_GPIO_Port GPIOA
+#define LED0_Pin GPIO_PIN_3
+#define LED0_GPIO_Port GPIOA
+#define LED1_Pin GPIO_PIN_4
+#define LED1_GPIO_Port GPIOA
 #define OLED_SCL_Pin GPIO_PIN_8
 #define OLED_SCL_GPIO_Port GPIOB
 #define OLED_SDA_Pin GPIO_PIN_9
