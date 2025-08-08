@@ -54,3 +54,8 @@ void BSP_MCP4725_SetHighVoltage(float voltage)
     // 4095 是12位DAC的最大值 (2^12 - 1)
     BSP_MCP4725_SetVoltage(voltage);
 }
+
+
+float BSP_MCP4725_getVoltage(){
+	return MCP4725_getVoltage(&myMCP4725);
+}

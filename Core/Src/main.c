@@ -56,9 +56,9 @@
 
 /* USER CODE BEGIN PV */
 extern MCP4725 myMCP4725;
-double DAC_Voltage = 1.5;
-double ADC_Voltage = 1.5;
-double High_Voltage = 300.0;
+float DAC_Voltage = 1.5;
+float ADC_Voltage = 1.5;
+float High_Voltage = 300.0;
 uint16_t KeyNum;
 float adc_voltage;
 /* USER CODE END PV */
@@ -153,6 +153,7 @@ int main(void)
 				High_Voltage += 10;
 			}
 			BSP_MCP4725_SetHighVoltage(High_Voltage);
+			DAC_Voltage = BSP_MCP4725_getVoltage();
 			ADC_Voltage = BSP_ADC_GetVoltage();
     /* USER CODE END WHILE */
 
